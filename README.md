@@ -1,6 +1,6 @@
 **If you love philosophy or want to become better than you were yesterday, check out my site:** https://ubermenschs.com </br> 
 
-**Check out my online portofolio:** [arthurkantor.com](https://arthurkantor.com)</br>
+**Check out my online portfolio:** [arthurkantor.com](https://arthurkantor.com)</br>
 **Check out my resume in PDF format:** [Resume](https://github.com/user-attachments/files/35515885/Arthur_Kantor_resume.pdf)
 
 ## About
