@@ -1,7 +1,7 @@
 **If you love philosophy or want to become better than you were yesterday, check out my site:** https://ubermenschs.com </br> 
 
 **Check out my online portfolio:** [arthurkantor.com](https://arthurkantor.com)</br>
-**Check out my resume in PDF format:** [Resume](https://github.com/user-attachments/files/35570157/Arthur_Kantor_resume.pdf)
+**Check out my resume in PDF format:** [Resume](https://github.com/user-attachments/files/35571574/Arthur_Kantor_resume.pdf)
 
 ## About
 I'm Arthur,
@@ -51,6 +51,6 @@ and Vexio concurrently using Python’s asyncio, each in its own cloud browser. 
 ### Get in touch
 - [LinkedIn](https://www.linkedin.com/in/arthurkantor/)
 - Email - [kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com)
-- [Resume](https://github.com/user-attachments/files/35570157/Arthur_Kantor_resume.pdf)
+- [Resume](https://github.com/user-attachments/files/35571574/Arthur_Kantor_resume.pdf)
 - Phone Number: +40 721 254 997
 
