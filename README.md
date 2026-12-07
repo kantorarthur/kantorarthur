@@ -98,16 +98,15 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
 
 ## Tech stack
 
-| Main language | C++ (17, 20, 26) |
+| Main language | C++ (11, 14, 17, 20, 23, 26) |
 |---|---|
-| **Also** | C, Java, Python, SQL, VHDL, x86 Assembly |
+| **Also** | C, Python, Java SQL, VHDL, x86 Assembly |
 | **Build and test** | CMake, GCC 16.1, Google Test, Docker, Git, Linux |
 | **Backend and network** | REST APIs, HTTP, TCP/IP, UDP, Redis, Render |
-| **AI** | Anthropic API, Kernel API, Claude Code |
+| **AI** | Anthropic API, Kernel API, Claude Code, Local Models such as QWEN |
 | **Editors and hardware** | Neovim, VS Code, IntelliJ, Vivado |
 
 ## Get in touch
-
-If you work on low-latency or embedded C++, I'd love to hear from you: [kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com) or [LinkedIn](https://www.linkedin.com/in/arthurkantor/).
+[kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com) or [LinkedIn](https://www.linkedin.com/in/arthurkantor/).
 
 <img src="assets/footer.svg" width="100%" alt="">
