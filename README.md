@@ -14,12 +14,16 @@
 I'm a third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. I like C++ most in the places where you need to know what the machine does before you know what your code does: **high-frequency trading** and **critical embedded systems**.
 
 - I read philosophy, and built [ubermenschs.com](https://ubermenschs.com) to practice it every day
+- Online Portfolio: [arthurkantor.com](https://arthurkantor.com)
+- I'm currently based in Cluj-Napoca, Romania.
 
 ## <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator
 
-<a href="assets/implied-volatility.svg"><img src="assets/implied-volatility-small.svg" width="380" align="right" alt="Call price by volatility tested. The search goes up in steps of 0.05, comes back in steps of 0.01 and matches the contract price at 0.20."></a>
-
 When you buy a call option, its price implies a volatility that nobody shows you. This multithreaded C++26 program estimates it with Monte Carlo simulation, in about **0.037 seconds per contract**.
+
+<p align="center">
+  <a href="assets/implied-volatility.svg"><img src="assets/implied-volatility.svg" width="600" alt="The program raises volatility in steps of 0.05, steps back by 0.01, and stops within 0.15 of the contract price. Median runtime: 60.3 ms with 4 threads, 41.8 ms with 10 pinned threads, 37.5 ms with 10 threads."></a>
+</p>
 
 
 - **No shared generator state:** every thread owns a `std::philox4x32` generator with its own seed
@@ -27,8 +31,6 @@ When you buy a call option, its price implies a volatility that nobody shows you
 - **Measured, not assumed:** my simple core pinning made it slower (41.8 ms against 37.5 ms), so I left it out
 
 [Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
-
-<br clear="right">
 
 ## <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner
 
@@ -61,7 +63,6 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
       <p>A web app for daily philosophical practice. C++20 REST API on Redis, with Web Push reminders and a rate limiter.</p>
       <p><b>93 / 117 / 135 ms</b> at p50 / p95 / p99, over 1,000 HTTPS requests from Romania to Frankfurt, each on a new TLS connection.</p>
       <p><code>C++20</code> <code>Crow</code> <code>Redis</code> <code>React</code> <code>TypeScript</code></p>
-      <p><sub>Aquila, for Zarathustra's eagle</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/gemini.svg" width="40" align="center" alt="Gemini"> <a href="https://github.com/kantorarthur/Cache_Controller_with_Snoopy_Coherence_for_a_Dual-Core_System_VHDL">Dual-core cache controller</a></h3>
@@ -69,7 +70,6 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
       <p>Two cores with private write-back caches, kept consistent by the MSI snoopy protocol. It runs on a Basys 3 FPGA and has a step-by-step viewer.</p>
       <p><b>7 scenarios</b> in a self-checking testbench.</p>
       <p><code>VHDL</code> <code>Vivado</code> <code>C++17</code> <code>Dear ImGui</code></p>
-      <p><sub>Gemini, for the two cores</sub></p>
     </td>
   </tr>
   <tr>
@@ -78,8 +78,7 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
       <p><a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow"><img src="assets/errand-crew.webp" width="280" alt="Errand Crew checking four shops in parallel"></a></p>
       <p>Amazon Developer Hackathon entry. You ask for a product out loud; a planner, four shop agents and a judge find the cheapest one across four Romanian shops.</p>
       <p>About <b>$0.01</b> per search, <b>91</b> automated tests. <a href="https://www.youtube.com/watch?v=wEPq4M-xuaM">Watch the demo</a></p>
-      <p><code>Python</code> <code>asyncio</code> <code>FastMCP</code> <code>Anthropic API</code> <code>Kernel</code></p>
-      <p><sub>The Pleiades, for the six agents</sub></p>
+      <p><code>Python</code> <code>asyncio</code> <code>FastMCP</code> <code>Anthropic API</code> <code>Kernel.sh</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/cassiopeia.svg" width="40" align="center" alt="Cassiopeia"> <a href="https://github.com/kantorarthur/MIPS32_CPU">MIPS32 processor</a></h3>
@@ -87,7 +86,6 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
       <p>A 32-bit processor in two versions, single-cycle and 5-stage pipeline, with a demo program written in its own instruction set.</p>
       <p>Developed and tested on a <b>Nexys A7</b> board.</p>
       <p><code>VHDL</code> <code>Vivado</code> <code>FPGA</code></p>
-      <p><sub>Cassiopeia, five stars for five stages. Datapath diagram from the Computer Architecture course.</sub></p>
     </td>
   </tr>
   <tr>
@@ -95,16 +93,15 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
       <h3><img src="assets/hydra.svg" width="40" align="center" alt="Hydra"> <a href="https://github.com/kantorarthur/clients-queue-simulation-application">Queue management simulation</a></h3>
       <p>A supermarket checkout, simulated live. Every queue runs on its own thread, and clients go to the shortest queue or the shortest wait.</p>
       <p><code>Java</code> <code>Multithreading</code> <code>Swing</code></p>
-      <p><sub>Hydra, the longest constellation, for the longest queue</sub></p>
     </td>
   </tr>
 </table>
 
 ## Tech stack
 
-| Main language | C++ (11, 14, 17, 20, 23, 26) |
+| Main languages | C++ (11, 14, 17, 20, 23, 26), C, Python, VHDL |
 |---|---|
-| **Also** | C, Python, Java SQL, VHDL, x86 Assembly |
+| **Also** | Java SQL, x86 Assembly |
 | **Build and test** | CMake, GCC 16.1, Google Test, Docker, Git, Linux |
 | **Backend and network** | REST APIs, HTTP, TCP/IP, UDP, Redis, Render |
 | **AI** | Anthropic API, Kernel API, Claude Code, Local Models such as QWEN |
@@ -112,5 +109,3 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
 
 ## Get in touch
 [kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com) or [LinkedIn](https://www.linkedin.com/in/arthurkantor/).
-
-<img src="assets/footer.svg" width="100%" alt="">
