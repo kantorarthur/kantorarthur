@@ -13,8 +13,6 @@
 
 I'm a third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. I like C++ most in the places where you need to know what the machine does before you know what your code does: **high-frequency trading** and **critical embedded systems**.
 
-- Looking for a **2027 software engineering internship**, and happy to relocate
-- **Top 5** with my team at Bloomberg BPuzzled 2026, Cluj-Napoca
 - I read philosophy, and built [ubermenschs.com](https://ubermenschs.com) to practice it every day
 - I speak English and Romanian
 
