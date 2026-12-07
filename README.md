@@ -1,56 +1,115 @@
-**If you love philosophy or want to become better than you were yesterday, check out my site:** https://ubermenschs.com </br> 
+<p align="center">
+  <a href="https://arthurkantor.com"><img src="assets/banner.svg" width="100%" alt="Arthur Kantor. C++, close to the machine."></a>
+</p>
 
-**Check out my online portfolio:** [arthurkantor.com](https://arthurkantor.com)</br>
-**Check out my resume in PDF format:** [Resume](https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf)
+<p align="center">
+  <a href="https://arthurkantor.com"><img src="https://img.shields.io/badge/Portfolio-arthurkantor.com-2c416f?style=for-the-badge&labelColor=0c1733" alt="Portfolio: arthurkantor.com"></a>
+  <a href="https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2c416f?style=for-the-badge&labelColor=0c1733" alt="Resume, PDF"></a>
+  <a href="https://www.linkedin.com/in/arthurkantor/"><img src="https://img.shields.io/badge/LinkedIn-arthurkantor-2c416f?style=for-the-badge&labelColor=0c1733" alt="LinkedIn: arthurkantor"></a>
+  <a href="mailto:kantorarthur222@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-2c416f?style=for-the-badge&labelColor=0c1733" alt="Email"></a>
+</p>
 
-## About
-I'm Arthur,
+## About me
 
-a 20 year old **third year student** pursuing a **bachelor's degree in Computer Science at the Technical University of Cluj-Napoca** (TUCN).<br>
-I'm currently based in **Cluj-Napoca, Romania**.
+I'm a third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. I like C++ most in the places where you need to know what the machine does before you know what your code does: **high-frequency trading** and **critical embedded systems**.
 
-I'm highly interested in C++ and its application in fields where you first need to know what your machine does before knowing what your code does, such as High Frequency Trading and Critical Embedded Systems.
+- Looking for a **2027 software engineering internship**, and happy to relocate
+- **Top 5** with my team at Bloomberg BPuzzled 2026, Cluj-Napoca
+- I read philosophy, and built [ubermenschs.com](https://ubermenschs.com) to practice it every day
+- I speak English and Romanian
 
-### Tech Stack & Tools
-* **Languages:** C++ (11/14/17/20/23/26) (primary focus), C, x86 Assembly, VHDL, SQL, Java, Python
-* **Network Protocols:** UDP, TCP/IP, HTTP, REST APIs
-* **Tools & Technologies:** CMake, Google Test, Redis, Docker, Anthropic API, Kernel.sh API, GCC 16.1, Claude Code, Render,
-Neovim, Git/GitHub, Linux, Vivado, VS Code, IntelliJ
-* **Spoken Languages:** English and Romanian
+## <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator
 
+When you buy a call option, its price implies a volatility that nobody shows you. This multithreaded C++26 program estimates it with Monte Carlo simulation, in about **0.037 seconds per contract**.
 
-### Recent Projects
-* [**Implied Volatility Estimator**](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator): Implemented a C++ program that estimates the implied volatility of a European call option in about 0.037 seconds while also running millions of simulations per contract. The program estimates the volatility factor using the "Monte Carlo Simulation" that also uses the newly added C++26 feature "std::philox_engine". The idea to implement this program in C++ came to my mind while taking notes on this [**personal study about the "Black-Scholes" model and its implementation using the Monte Carlo Simulation**](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers).
+<a href="https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator"><img src="assets/implied-volatility.svg" width="100%" alt="The program raises volatility in steps of 0.05, steps back by 0.01, and stops within 0.15 of the contract price. Median runtime: 60.3 ms with 4 threads, 41.8 ms with 10 pinned threads, 37.5 ms with 10 threads."></a>
 
-* [**The Rime of the Ancient Mariner - Game**](https://github.com/kantorarthur/rime_of_the_ancient_mariner_game): **I really loved Iron Maiden's song "Rime of the Ancient Mariner" (Powerslave, 1984). After listening to it, I read Samuel Taylor Coleridge's poem that the song is based on, and then I decided to turn the story into a game for my university graphics project.** </br>
-C++17 and OpenGL 4.1 core, with shaders written in GLSL
-GLFW for the window and input, GLEW to load OpenGL, GLM for the mathematics
-CMake for the build
-tinyobjloader for OBJ models, stb_image for textures, stb_easy_font for on-screen text
-Blender (Python scripts) to build the skinned characters and export their animations
-ImageMagick and Python to convert textures and skyboxes and to generate some models
+- **No shared generator state:** every thread owns a `std::philox4x32` generator with its own seed
+- **No locks:** each thread writes its payoff sum to its own slot
+- **Measured, not assumed:** my simple core pinning made it slower (41.8 ms against 37.5 ms), so I left it out
 
+[Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
 
-* [**ubermenschs.com**](https://ubermenschs.com): **I love philosophy, but found no website to study it that also keeps me motivated, so I built the one I wanted** </br>
-Full-stack PWA for daily philosophical practice: C++20 REST API (Crow) on Redis (AOF + replica), React + TypeScript frontend, a scheduler thread sending Web Push reminders and a Redis rate limiter.</br> **Latency** (1,000 HTTPS requests, Romania to Frankfurt, new TLS connection each): p50/p95/p99 = 93/117/135 ms; time to first byte on an open connection: 60 ms (p50).
+## <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner
 
+Iron Maiden's song led me to Coleridge's poem, and the poem became my university graphics project: a story-driven 3D game in **C++17 and OpenGL 4.1**.
 
-* [**Dual-Core Cache Controller with MSI Snoopy Coherence**](https://github.com/kantorarthur/Cache_Controller_with_Snoopy_Coherence_for_a_Dual-Core_System_VHDL): **I built this project to solve a common problem: understanding how a cache coherence protocol actually works.** </br>
-Two cores with private write-back caches share one bus, and the MSI snoopy protocol keeps their copies consistent. Self-checking VHDL testbench (7 scenarios), a C++17 Dear ImGui step-by-step viewer and a Basys 3 FPGA build.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kantorarthur/rime_of_the_ancient_mariner_game/main/pictures_videos/scenes_from_game/01_storm_ship_and_lighthouse.jpg" width="32%" alt="The ship and the lighthouse in a storm">
+  <img src="https://raw.githubusercontent.com/kantorarthur/rime_of_the_ancient_mariner_game/main/pictures_videos/scenes_from_game/06_ghost_ship_approaching.jpg" width="32%" alt="The ghost ship approaching">
+  <img src="https://raw.githubusercontent.com/kantorarthur/rime_of_the_ancient_mariner_game/main/pictures_videos/scenes_from_game/09_water_snakes.jpg" width="32%" alt="The water-snakes">
+</p>
 
-* [**Amazon Developer Hackaton - Six Agentic AI Workflow**](https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow): The MCP server (FastMCP, MCP over Streamable HTTP) uses a six agentic AI workflow: a planner (Claude Sonnet 5.5) turns the spoken request into a plan, and four worker agents (Claude Haiku 5.5) browse Evomag, Altex, MediaGalaxy
-and Vexio concurrently using Python’s asyncio, each in its own cloud browser. The judge model it's mainly used to word the results. The cost per search is 0.01$.
+<details>
+<summary><b>What's in the renderer</b></summary>
+<br>
 
+- **Sea and sky:** Gerstner waves with Fresnel reflections, height fog, instanced rain, procedural lightning
+- **Light:** Blinn-Phong with directional, point and spot lights, shadow mapping with PCF, a volumetric lighthouse beam
+- **Characters:** skeletal animation, with models built and exported through Blender Python scripts
+- **Libraries:** GLFW, GLEW, GLM, tinyobjloader, stb_image, stb_easy_font
 
-  
-* [**MIPS32 Processor**](https://github.com/kantorarthur/MIPS32_CPU): Implemented a fully functional 32-bit Processor using the MIPS32 architecture in VHDL. The project implements: the main data path and control logic found in a processor; instruction set; a demonstration program using the implemented instruction set.
-* [**Queue Management Simulation**](https://github.com/kantorarthur/clients-queue-simulation-application): A multi-threaded Java application simulating a client-server queueing system. It features configurable distribution strategies (Shortest Queue/Time), concurrent processing, and detailed performance logging.
+</details>
 
----
+[Code](https://github.com/kantorarthur/rime_of_the_ancient_mariner_game) · [Watch the gameplay](https://www.youtube.com/watch?v=5DbbJfZq_Qg)
 
-### Get in touch
-- [LinkedIn](https://www.linkedin.com/in/arthurkantor/)
-- Email - [kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com)
-- [Resume](https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf)
-- Phone Number: +40 721 254 997
+## More projects
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/aquila.svg" width="40" align="center" alt="Aquila"> <a href="https://ubermenschs.com">ubermenschs.com</a></h3>
+      <p>A web app for daily philosophical practice. C++20 REST API on Redis, with Web Push reminders and a rate limiter.</p>
+      <p><b>93 / 117 / 135 ms</b> at p50 / p95 / p99, over 1,000 HTTPS requests from Romania to Frankfurt, each on a new TLS connection.</p>
+      <p><code>C++20</code> <code>Crow</code> <code>Redis</code> <code>React</code> <code>TypeScript</code></p>
+      <p><sub>Aquila, for Zarathustra's eagle</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/gemini.svg" width="40" align="center" alt="Gemini"> <a href="https://github.com/kantorarthur/Cache_Controller_with_Snoopy_Coherence_for_a_Dual-Core_System_VHDL">Dual-core cache controller</a></h3>
+      <p>Two cores with private write-back caches, kept consistent by the MSI snoopy protocol. It runs on a Basys 3 FPGA and has a step-by-step viewer.</p>
+      <p><b>7 scenarios</b> in a self-checking testbench.</p>
+      <p><code>VHDL</code> <code>Vivado</code> <code>C++17</code> <code>Dear ImGui</code></p>
+      <p><sub>Gemini, for the two cores</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="assets/pleiades.svg" width="40" align="center" alt="Pleiades"> <a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow">Errand Crew</a></h3>
+      <p>Amazon Developer Hackathon entry. You ask for a product out loud; a planner, four shop agents and a judge find the cheapest one across four Romanian shops.</p>
+      <p>About <b>$0.01</b> per search, <b>91</b> automated tests. <a href="https://www.youtube.com/watch?v=wEPq4M-xuaM">Watch the demo</a></p>
+      <p><code>Python</code> <code>asyncio</code> <code>FastMCP</code> <code>Anthropic API</code> <code>Kernel</code></p>
+      <p><sub>The Pleiades, for the six agents</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="assets/cassiopeia.svg" width="40" align="center" alt="Cassiopeia"> <a href="https://github.com/kantorarthur/MIPS32_CPU">MIPS32 processor</a></h3>
+      <p>A 32-bit processor in two versions, single-cycle and 5-stage pipeline, with a demo program written in its own instruction set.</p>
+      <p>Developed and tested on a <b>Nexys A7</b> board.</p>
+      <p><code>VHDL</code> <code>Vivado</code> <code>FPGA</code></p>
+      <p><sub>Cassiopeia, five stars for five stages</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="assets/hydra.svg" width="40" align="center" alt="Hydra"> <a href="https://github.com/kantorarthur/clients-queue-simulation-application">Queue management simulation</a></h3>
+      <p>A supermarket checkout, simulated live. Every queue runs on its own thread, and clients go to the shortest queue or the shortest wait.</p>
+      <p><code>Java</code> <code>Multithreading</code> <code>Swing</code></p>
+      <p><sub>Hydra, the longest constellation, for the longest queue</sub></p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+| Main language | C++ (17, 20, 26) |
+|---|---|
+| **Also** | C, Java, Python, SQL, VHDL, x86 Assembly |
+| **Build and test** | CMake, GCC 16.1, Google Test, Docker, Git, Linux |
+| **Backend and network** | REST APIs, HTTP, TCP/IP, UDP, Redis, Render |
+| **AI** | Anthropic API, Kernel API, Claude Code |
+| **Editors and hardware** | Neovim, VS Code, IntelliJ, Vivado |
+
+## Get in touch
+
+If you work on low-latency or embedded C++, I'd love to hear from you: [kantorarthur222@gmail.com](mailto:kantorarthur222@gmail.com) or [LinkedIn](https://www.linkedin.com/in/arthurkantor/).
+
+<img src="assets/footer.svg" width="100%" alt="">
