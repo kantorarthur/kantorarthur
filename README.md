@@ -101,7 +101,7 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
 
 | Main languages | C++ (11, 14, 17, 20, 23, 26), C, Python, VHDL |
 |---|---|
-| **Also** | Java SQL, x86 Assembly |
+| **Also** | Java, SQL, x86 Assembly |
 | **Build and test** | CMake, GCC 16.1, Google Test, Docker, Git, Linux |
 | **Backend and network** | REST APIs, HTTP, TCP/IP, UDP, Redis, Render |
 | **AI** | Anthropic API, Kernel API, Claude Code, Local Models such as QWEN |
