@@ -21,12 +21,12 @@ I'm a third-year **Computer Science** student at the **Technical University of C
 
 # Projects 
 
-### <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator (C++26 using Monte Carlo simulation)
+###  <a href="https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator"><img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator (C++26 using Monte Carlo simulation)
 
 When you buy a call option, its price implies a volatility that nobody shows you. This multithreaded C++26 program estimates it with Monte Carlo simulation, in about **0.037 seconds per contract**.
 
 <p align="center">
-  <a href="assets/implied-volatility.svg"><img src="assets/implied-volatility.svg" width="600" alt="The program raises volatility in steps of 0.05, steps back by 0.01, and stops within 0.15 of the contract price. Median runtime: 60.3 ms with 4 threads, 41.8 ms with 10 pinned threads, 37.5 ms with 10 threads."></a>
+  <a href="https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator"><img src="assets/implied-volatility.svg" width="600" alt="The program raises volatility in steps of 0.05, steps back by 0.01, and stops within 0.15 of the contract price. Median runtime: 60.3 ms with 4 threads, 41.8 ms with 10 pinned threads, 37.5 ms with 10 threads."></a>
 </p>
 
 
@@ -36,7 +36,7 @@ When you buy a call option, its price implies a volatility that nobody shows you
 
 [Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
 
-## <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner - 3D game (OpenGL and C++17)
+## <a href="https://github.com/kantorarthur/rime_of_the_ancient_mariner_game"> <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner - 3D game (OpenGL and C++17)
 
 <a href="https://www.youtube.com/watch?v=5DbbJfZq_Qg"><img src="assets/mariner.webp" width="380" align="right" alt="The mariner's ship in a night storm, with the lighthouse beam behind it"></a>
 
