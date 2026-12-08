@@ -17,7 +17,9 @@ I'm a third-year **Computer Science** student at the **Technical University of C
 - Online Portfolio: [arthurkantor.com](https://arthurkantor.com)
 - I'm currently based in Cluj-Napoca, Romania.
 
-## <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator
+# Projects 
+
+### <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator
 
 When you buy a call option, its price implies a volatility that nobody shows you. This multithreaded C++26 program estimates it with Monte Carlo simulation, in about **0.037 seconds per contract**.
 
@@ -28,7 +30,7 @@ When you buy a call option, its price implies a volatility that nobody shows you
 
 - **No shared generator state:** every thread owns a `std::philox4x32` generator with its own seed
 - **No locks:** each thread writes its payoff sum to its own slot
-- **Measured, not assumed:** my simple core pinning made it slower (41.8 ms against 37.5 ms), so I left it out
+- **Measured:** my simple core pinning made it slower (41.8 ms against 37.5 ms), so I left it out
 
 [Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
 
