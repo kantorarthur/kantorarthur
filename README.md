@@ -19,7 +19,7 @@ I'm a third-year **Computer Science** student at the **Technical University of C
 
 # Projects 
 
-### <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator
+### <img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator (C++26 using Monte Carlo simulation)
 
 When you buy a call option, its price implies a volatility that nobody shows you. This multithreaded C++26 program estimates it with Monte Carlo simulation, in about **0.037 seconds per contract**.
 
@@ -34,7 +34,7 @@ When you buy a call option, its price implies a volatility that nobody shows you
 
 [Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
 
-## <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner
+## <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner - 3D game (OpenGL and C++17)
 
 <a href="https://www.youtube.com/watch?v=5DbbJfZq_Qg"><img src="assets/mariner.webp" width="380" align="right" alt="The mariner's ship in a night storm, with the lighthouse beam behind it"></a>
 
