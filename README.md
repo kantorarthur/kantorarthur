@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://arthurkantor.com"><img src="https://img.shields.io/badge/Portfolio-arthurkantor.com-2c416f?style=for-the-badge&labelColor=0c1733" alt="Portfolio: arthurkantor.com"></a>
-  <a href="https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2c416f?style=for-the-badge&labelColor=0c1733" alt="Resume, PDF"></a>
-</br>
-  <a href="https://www.linkedin.com/in/arthurkantor/"><img src="https://img.shields.io/badge/LinkedIn-arthurkantor-2c416f?style=for-the-badge&labelColor=0c1733" alt="LinkedIn: arthurkantor"></a>
-  <a href="mailto:kantorarthur222@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-2c416f?style=for-the-badge&labelColor=0c1733" alt="Email"></a>
+  <a href="https://arthurkantor.com"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio: arthurkantor.com"></a>
+  <a href="https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf"><img src="assets/btn-resume.svg" height="32" alt="Resume, PDF"></a>
+  <a href="https://www.linkedin.com/in/arthurkantor/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" height="32" alt="LinkedIn"><img src="assets/btn-linkedin.svg" height="32" alt="in/arthurkantor"></a>
+  <a href="mailto:kantorarthur222@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email me"></a>
+</p>
+
 </p>
 
 ## About me
