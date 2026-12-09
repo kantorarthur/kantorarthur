@@ -1,6 +1,3 @@
-<p align="center">
-  <a href="https://arthurkantor.com"><img src="assets/banner.svg" width="100%" alt="Arthur Kantor. C++, close to the machine."></a>
-</p>
 
 <p align="center">
   <a href="https://arthurkantor.com"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio: arthurkantor.com"></a>
