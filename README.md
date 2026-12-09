@@ -23,8 +23,6 @@ I'm a third-year **Computer Science** student at the **Technical University of C
 
 ### <a href="https://arthurkantor.com"><img src="assets/ursa-major.svg" width="44" align="center" alt="Ursa Major"> Online portfolio</a>
 
-My projects, awards and CV on one page, under a night sky whose constellations draw themselves as you scroll: [arthurkantor.com](https://arthurkantor.com).
-
 ### <a href="https://github.com/kantorarthur/AGENTCode-IDE"><img src="assets/orion.svg" width="44" align="center" alt="Orion"> AGENTCode IDE (C++23, Rust, Tauri, React, TypeScript)</a>
 
 An open-source, AI agent-friendly desktop IDE. Run coding agents on **open-source models** (Qwen, DeepSeek, Llama) through Ollama, LM Studio or OpenCode, and **watch their workflow** step by step.
