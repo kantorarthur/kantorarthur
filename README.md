@@ -19,7 +19,25 @@ I'm a third-year **Computer Science** student at the **Technical University of C
 - Online Portfolio: [arthurkantor.com](https://arthurkantor.com)
 - I'm currently based in Cluj-Napoca, Romania.
 
-# Projects 
+# Projects
+
+### <a href="https://arthurkantor.com"><img src="assets/ursa-major.svg" width="44" align="center" alt="Ursa Major"> Online portfolio</a>
+
+My projects, awards and CV on one page, under a night sky whose constellations draw themselves as you scroll: [arthurkantor.com](https://arthurkantor.com).
+
+### <a href="https://github.com/kantorarthur/AGENTCode-IDE"><img src="assets/orion.svg" width="44" align="center" alt="Orion"> AGENTCode IDE (C++23, Rust, Tauri, React, TypeScript)</a>
+
+An open-source, AI agent-friendly desktop IDE. Run coding agents on **open-source models** (Qwen, DeepSeek, Llama) through Ollama, LM Studio or OpenCode, and **watch their workflow** step by step.
+
+<p align="center">
+  <a href="https://github.com/kantorarthur/AGENTCode-IDE"><img src="assets/agentcode.webp" width="600" alt="AGENTCode: five agents on one project, the Reviewer's chat with the files it changed, and every agent's status on the right"></a>
+</p>
+
+- **Very easy to use:** deploy an agent, give it a task, read its diff and accept it
+- **Every agent in its own git worktree:** agents never touch each other's files or yours
+- **Checked before you accept:** an agent's changes are built and tested first
+
+[Code](https://github.com/kantorarthur/AGENTCode-IDE) · [agentcode.win](https://agentcode.win)
 
 ###  <a href="https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator"><img src="assets/libra.svg" width="44" align="center" alt="Libra"> Implied Volatility Estimator (C++26 using Monte Carlo simulation)
 
@@ -36,37 +54,16 @@ When you buy a call option, its price implies a volatility that nobody shows you
 
 [Code](https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator) · [My study notes on Black-Scholes and Monte Carlo (in Romanian)](https://github.com/kantorarthur/Monte_Carlo_Black_Scholes_Study_Papers)
 
-## <a href="https://github.com/kantorarthur/rime_of_the_ancient_mariner_game"> <img src="assets/lyra.svg" width="44" align="center" alt="Lyra"> The Rime of the Ancient Mariner - 3D game (OpenGL and C++17)
-
-<a href="https://www.youtube.com/watch?v=5DbbJfZq_Qg"><img src="assets/mariner.webp" width="380" align="right" alt="The mariner's ship in a night storm, with the lighthouse beam behind it"></a>
-
-Iron Maiden's song led me to Coleridge's poem, and the poem became my university graphics project: a story-driven 3D game in **C++17 and OpenGL 4.1**.
-
-<details>
-<summary><b>What's in the renderer</b></summary>
-<br>
-
-- **Sea and sky:** Gerstner waves with Fresnel reflections, height fog, instanced rain, procedural lightning
-- **Light:** Blinn-Phong with directional, point and spot lights, shadow mapping with PCF, a volumetric lighthouse beam
-- **Characters:** skeletal animation, with models built and exported through Blender Python scripts
-- **Libraries:** GLFW, GLEW, GLM, tinyobjloader, stb_image, stb_easy_font
-
-</details>
-
-[Code](https://github.com/kantorarthur/rime_of_the_ancient_mariner_game) · [Watch the gameplay](https://www.youtube.com/watch?v=5DbbJfZq_Qg)
-
-<br clear="right">
-
 ## More projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="assets/aquila.svg" width="40" align="center" alt="Aquila"> <a href="https://ubermenschs.com">ubermenschs.com</a></h3>
-      <p><a href="https://ubermenschs.com"><img src="assets/philosophers.webp" width="280" alt="Painting of two philosophers with their books"></a></p>
-      <p>A web app for daily philosophical practice. C++20 REST API on Redis, with Web Push reminders and a rate limiter.</p>
-      <p><b>93 / 117 / 135 ms</b> at p50 / p95 / p99, over 1,000 HTTPS requests from Romania to Frankfurt, each on a new TLS connection.</p>
-      <p><code>C++20</code> <code>Crow</code> <code>Redis</code> <code>React</code> <code>TypeScript</code></p>
+      <h3><img src="assets/pleiades.svg" width="40" align="center" alt="Pleiades"> <a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow">Errand Crew</a></h3>
+      <p><a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow"><img src="assets/errand-crew.webp" width="280" alt="Errand Crew checking four shops in parallel"></a></p>
+      <p>Amazon Developer Hackathon entry. You ask for a product out loud; a planner, four shop agents and a judge find the cheapest one across four Romanian shops.</p>
+      <p>About <b>$0.01</b> per search, <b>91</b> automated tests. <a href="https://www.youtube.com/watch?v=wEPq4M-xuaM">Watch the demo</a></p>
+      <p><code>Python</code> <code>asyncio</code> <code>FastMCP</code> <code>Anthropic API</code> <code>Kernel.sh</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/gemini.svg" width="40" align="center" alt="Gemini"> <a href="https://github.com/kantorarthur/Cache_Controller_with_Snoopy_Coherence_for_a_Dual-Core_System_VHDL">Dual-core cache controller</a></h3>
@@ -78,11 +75,11 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="assets/pleiades.svg" width="40" align="center" alt="Pleiades"> <a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow">Errand Crew</a></h3>
-      <p><a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow"><img src="assets/errand-crew.webp" width="280" alt="Errand Crew checking four shops in parallel"></a></p>
-      <p>Amazon Developer Hackathon entry. You ask for a product out loud; a planner, four shop agents and a judge find the cheapest one across four Romanian shops.</p>
-      <p>About <b>$0.01</b> per search, <b>91</b> automated tests. <a href="https://www.youtube.com/watch?v=wEPq4M-xuaM">Watch the demo</a></p>
-      <p><code>Python</code> <code>asyncio</code> <code>FastMCP</code> <code>Anthropic API</code> <code>Kernel.sh</code></p>
+      <h3><img src="assets/lyra.svg" width="40" align="center" alt="Lyra"> <a href="https://github.com/kantorarthur/rime_of_the_ancient_mariner_game">The Rime of the Ancient Mariner</a></h3>
+      <p><a href="https://www.youtube.com/watch?v=5DbbJfZq_Qg"><img src="assets/mariner.webp" width="280" alt="The mariner's ship in a night storm, with the lighthouse beam behind it"></a></p>
+      <p>Iron Maiden's song led me to Coleridge's poem, and the poem became my university graphics project: a story-driven 3D game.</p>
+      <p>Gerstner waves, shadow mapping, a volumetric lighthouse beam, skeletal animation. <a href="https://www.youtube.com/watch?v=5DbbJfZq_Qg">Watch the gameplay</a></p>
+      <p><code>C++17</code> <code>OpenGL 4.1</code> <code>GLSL</code> <code>Blender</code></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="assets/cassiopeia.svg" width="40" align="center" alt="Cassiopeia"> <a href="https://github.com/kantorarthur/MIPS32_CPU">MIPS32 processor</a></h3>
@@ -93,7 +90,14 @@ Iron Maiden's song led me to Coleridge's poem, and the poem became my university
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h3><img src="assets/aquila.svg" width="40" align="center" alt="Aquila"> <a href="https://ubermenschs.com">ubermenschs.com</a></h3>
+      <p><a href="https://ubermenschs.com"><img src="assets/philosophers.webp" width="280" alt="Painting of two philosophers with their books"></a></p>
+      <p>A web app for daily philosophical practice: a C++20 REST API on Redis and a React + TypeScript frontend.</p>
+      <p><b>93 / 117 / 135 ms</b> at p50 / p95 / p99, over 1,000 HTTPS requests from Romania to Frankfurt, each on a new TLS connection.</p>
+      <p><code>C++20</code> <code>Crow</code> <code>Redis</code> <code>React</code> <code>TypeScript</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><img src="assets/hydra.svg" width="40" align="center" alt="Hydra"> <a href="https://github.com/kantorarthur/clients-queue-simulation-application">Queue management simulation</a></h3>
       <p>A supermarket checkout, simulated live. Every queue runs on its own thread, and clients go to the shortest queue or the shortest wait.</p>
       <p><code>Java</code> <code>Multithreading</code> <code>Swing</code></p>
