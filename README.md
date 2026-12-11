@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://arthurkantor.com"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio: arthurkantor.com"></a>
-  <a href="https://github.com/user-attachments/files/35790445/Arthur_Kantor_resume.pdf"><img src="assets/btn-resume.svg" height="32" alt="Resume, PDF"></a>
+  <a href="https://github.com/user-attachments/files/36241436/Arthur_Kantor_resume.pdf"><img src="assets/btn-resume.svg" height="32" alt="Resume, PDF"></a>
   <a href="https://www.linkedin.com/in/arthurkantor/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" height="32" alt="LinkedIn"><img src="assets/btn-linkedin.svg" height="32" alt="in/arthurkantor"></a>
   <a href="mailto:kantorarthur222@gmail.com"><img src="assets/btn-email.svg" height="32" alt="Email me"></a>
 </p>
