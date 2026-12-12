@@ -8,9 +8,9 @@
 
 </p>
 
-## About me
+## I'm Arthur
 
-I'm a third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. I like C++ most in the places where you need to know what the machine does before you know what your code does: **high-frequency trading** and **critical embedded systems**.
+A third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. </br></br>I like C++ most in the places where you need to know what the machine does before you know what your code does: **high-frequency trading** and **critical embedded systems**.
 
 - I read philosophy, and built [ubermenschs.com](https://ubermenschs.com) to practice it every day
 - Online Portfolio: [arthurkantor.com](https://arthurkantor.com)
