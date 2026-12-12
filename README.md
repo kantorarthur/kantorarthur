@@ -8,7 +8,7 @@
 
 </p>
 
-## I'm Arthur
+## Hi! I'm Arthur
 
 A third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. </br></br>I like C++ most in the places where you need to know what the machine does before you know what your code does, such as **high-frequency trading** and **critical embedded systems**.
 
