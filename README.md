@@ -1,4 +1,3 @@
-
 <p align="center">
   <a href="https://arthurkantor.com"><img src="assets/btn-portfolio.svg" height="32" alt="Portfolio: arthurkantor.com"></a>
   <a href="https://github.com/user-attachments/files/36413551/Arthur_Kantor_resume.pdf"><img src="assets/btn-resume.svg" height="32" alt="Resume, PDF"></a>
@@ -10,8 +9,14 @@
 
 ## Hi! I'm Arthur
 
-A third-year **Computer Science** student at the **Technical University of Cluj-Napoca**, Romania. </br></br>I like C++ most in the places where you need to know what the machine does before you know what your code does, such as **high-frequency trading** and **critical embedded systems**.
+A third-year Computer Science student at the Technical University of Cluj-Napoca, Romania. </br></br>I like C++ most in the places where you need to know what the machine does before you know what your code does, such as high-frequency trading and critical embedded systems.
 
-- Online Portfolio: [arthurkantor.com](https://arthurkantor.com)
-- Resume: [PDF Resume](https://github.com/user-attachments/files/36756760/Arthur_Kantor_resume.pdf)
-- I'm currently based in Cluj-Napoca, Romania.
+Online Portfolio: arthurkantor.com
+Resume: PDF Resume
+I'm currently based in Cluj-Napoca, Romania.
+
+## A cool project of mine :: AGENTCode - Run coding agents easily while watching their workflow within a very user-friendly interface
+
+<p align="center">
+  <a href="https://agentcode.win"><img src="assets/agentcode.gif" width="720" alt="AGENTCode on agentcode.win: an agent gets a task and starts helpers, another one reviews changes, and the results are accepted and merged"></a>
+</p>
