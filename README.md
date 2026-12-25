@@ -15,7 +15,7 @@ Online Portfolio: arthurkantor.com
 Resume: PDF Resume
 I'm currently based in Cluj-Napoca, Romania.
 
-## A cool project of mine :: AGENTCode - Run coding agents easily while watching their workflow within a very user-friendly interface
+## A cool project of mine :: AGENTCode - Run coding agents easily while watching their workflow within a very user-friendly interface [AGENTCode.win](https://agentcode.win)
 
 <p align="center">
   <a href="https://agentcode.win"><img src="assets/agentcode.gif" width="400" alt="AGENTCode on agentcode.win: an agent gets a task and starts helpers, another one reviews changes, and the results are accepted and merged"></a>
