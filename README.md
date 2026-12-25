@@ -18,5 +18,5 @@ I'm currently based in Cluj-Napoca, Romania.
 ## A cool project of mine :: AGENTCode - Run coding agents easily while watching their workflow within a very user-friendly interface
 
 <p align="center">
-  <a href="https://agentcode.win"><img src="assets/agentcode.gif" width="720" alt="AGENTCode on agentcode.win: an agent gets a task and starts helpers, another one reviews changes, and the results are accepted and merged"></a>
+  <a href="https://agentcode.win"><img src="assets/agentcode.gif" width="600" alt="AGENTCode on agentcode.win: an agent gets a task and starts helpers, another one reviews changes, and the results are accepted and merged"></a>
 </p>
