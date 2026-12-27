@@ -7,3 +7,33 @@
   <a href="mailto:kantorarthur222@gmail.com"><img width="49.7%" alt="Email - kantorarthur222@gmail.com" src="assets/link-email.png" /></a>
   <a href="https://www.linkedin.com/in/arthurkantor"><img width="49.7%" alt="LinkedIn - linkedin.com/in/arthurkantor" src="assets/link-linkedin.png" /></a>
 </p>
+
+<div align="center">
+<sub><sub>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="AGENTCode - IDE for coding agents" src="assets/project-agentcode.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://github.com/kantorarthur/AGENTCode-IDE"><img width="100%" align="left" alt="AGENTCode - View on GitHub" src="assets/project-agentcode-open.png" /></a></sup></sup>
+</details>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="Implied Volatility Estimator - Monte Carlo, C++26" src="assets/project-volatility.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://github.com/kantorarthur/Monte_Carlo_Implied_Volatility_Estimator"><img width="100%" align="left" alt="Implied Volatility Estimator - View on GitHub" src="assets/project-volatility-open.png" /></a></sup></sup>
+</details>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="Errand Crew - Six-agent AI workflow" src="assets/project-errand-crew.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://github.com/kantorarthur/alexa_plus_errand_crew_six_agentic_AI_workflow"><img width="100%" align="left" alt="Errand Crew - View on GitHub" src="assets/project-errand-crew-open.png" /></a></sup></sup>
+</details>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="MSI Cache Coherence - Dual-core, VHDL" src="assets/project-cache.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://github.com/kantorarthur/Cache_Controller_with_Snoopy_Coherence_for_a_Dual-Core_System_VHDL"><img width="100%" align="left" alt="MSI Cache Coherence - View on GitHub" src="assets/project-cache-open.png" /></a></sup></sup>
+</details>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="Rime of the Ancient Mariner - OpenGL game, C++" src="assets/project-mariner.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://github.com/kantorarthur/rime_of_the_ancient_mariner_game"><img width="100%" align="left" alt="Rime of the Ancient Mariner - View on GitHub" src="assets/project-mariner-open.png" /></a></sup></sup>
+</details>
+<details>
+<summary><sup><sup><picture><img width="100%" align="left" alt="ubermenschs.com - React, C++, Redis" src="assets/project-ubermenschs.png" /></picture></sup></sup></summary>
+<sup><sup><a href="https://ubermenschs.com"><img width="100%" align="left" alt="ubermenschs.com - Open ubermenschs.com" src="assets/project-ubermenschs-open.png" /></a></sup></sup>
+</details>
+</sub></sub>
+<br clear="all">
+</div>
